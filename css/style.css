@@ -1,7 +1,7 @@
 body {
     background-color: rgba(32, 35, 42, 1);
 }
-div {
+.bunda {
 gap: 20px;  
 display: grid;
 grid-template-columns: 20% 1fr 1fr;  
@@ -46,4 +46,57 @@ sidebar {
 footer {
     grid-area: ft;
     background-color: #424857;
+}
+
+
+
+
+
+
+
+
+.gyat {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-areas: 
+    "c1"
+    "c2"
+    ;
+    min-height: 100vh;
+    
+}
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    grid-area: c1;
+}
+.cont2{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    grid-area: c2;
+
+}
+.byx {
+  background-color:#424857 ;  
+  width: 270px;
+  margin: 10px;
+  border-radius: 15px;
+}
+.byx-imagine {
+height: 10px;
+margin-bottom: 15px;
+background-size: cover;
+border-radius: 15px 15px 0 0;
+}
+.card a {
+    background-color: black;
+    color: white;
+    padding: 15px 20px;
+    display: block;
+    text-align: center;
+    margin: 20px 50px;
 }

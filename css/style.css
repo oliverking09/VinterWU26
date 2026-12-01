@@ -51,10 +51,27 @@ footer {
 
 
 
+p {
+    padding-top: 20px;
+    font-family:serif;
+    font-size: larger;
+  
+}
 
-
-
-
+.banan {
+    font-size: larger; 
+    text-decoration: dotted;
+    color: black;   
+}
+.banan:link{
+    color: black;
+}
+.banan:hover{
+    color: pink;
+}
+.banan:visited{
+    color: black;
+}
 .gyat {
     box-sizing: border-box;
     padding: 0;

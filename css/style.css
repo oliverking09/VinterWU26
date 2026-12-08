@@ -16,7 +16,7 @@ grid-template-areas:
     
  min-height: 200vh;
 }
-header, nav, content1, content2, sidebar, footer {
+header, nav, .content1, .content2, main, footer {
     border-radius: 12px;
     padding: 20px;
   }
@@ -31,15 +31,18 @@ nav {
     grid-area: nv;
     background-color: #808CA8;
 }
-content1 {
+
+.content1 {
     grid-area: c1;
     background-color: #9FAED1;
 }
-content2 {
+.content2 {
     grid-area: c2;
     background-color: #424857;
+    display: flex;
+    justify-self:center;
 }
-sidebar {
+main {
     grid-area: sb;
     background-color: #616A80;
 }
@@ -47,8 +50,6 @@ footer {
     grid-area: ft;
     background-color: #424857;
 }
-
-
 
 
 p {
@@ -66,6 +67,7 @@ p {
 .banan:link{
     color: black;
 }
+
 .banan:hover{
     color: pink;
 }
@@ -82,6 +84,8 @@ p {
     "c2"
     ;
     min-height: 100vh;
+    justify-content: center;
+    text-align: center;
     
 }
 .container {
@@ -89,12 +93,14 @@ p {
     justify-content: center;
     flex-wrap: wrap;
     grid-area: c1;
+    padding: 5px;
 }
 .cont2{
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
     grid-area: c2;
+    padding: 5px;
 
 }
 .byx {
@@ -102,12 +108,14 @@ p {
   width: 270px;
   margin: 10px;
   border-radius: 15px;
+  justify-content: center;
 }
 .byx-imagine {
 height: 10px;
 margin-bottom: 15px;
 background-size: cover;
 border-radius: 15px 15px 0 0;
+justify-content: center;
 }
 .card a {
     background-color: black;
@@ -116,4 +124,64 @@ border-radius: 15px 15px 0 0;
     display: block;
     text-align: center;
     margin: 20px 50px;
+    justify-content: center;
+}
+.shurda{
+    gap: 20px;  
+    display: grid;
+    grid-template-columns: 20% 1fr 20%;  
+    grid-template-rows: 100px 100px 1fr 1fr 100px;
+      
+    grid-template-areas:
+    "he he he"
+    "ne ne ne"
+    "me mi su"
+    "me mi su"
+    "me mi su"
+    "ft ft ft";  
+}
+s{
+    grid-area: na;
+    justify-content: center;
+    text-align: center;
+    border-radius: 12px;
+    padding: 20px;
+
+}
+header{
+    grid-area: he;
+    justify-content: center;
+    text-align: center;
+    border-radius: 12px;
+    padding: 20px;
+}
+footer{
+    grid-area: ft;
+    justify-content: center;
+    text-align: center;
+    border-radius: 12px;
+    padding: 20px;
+}
+.middle {
+   
+    grid-area: mi;
+    justify-content: center;
+    text-align: center;
+    border-radius: 12px;
+    padding: 20px;
+  
+}
+.megabild{
+    grid-area: me;
+    justify-content: center;
+    text-align: center;
+    border-radius: 12px;
+    padding: 20px; 
+}
+.superbild{
+    grid-area: su;
+    justify-content: center;
+    text-align: center;
+    border-radius: 12px;
+    padding: 20px;
 }

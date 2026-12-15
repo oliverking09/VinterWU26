@@ -2,26 +2,27 @@ body {
     background-color: rgba(32, 35, 42, 1);
 }
 .bunda {
-gap: 20px;  
-display: grid;
-grid-template-columns: 20% 1fr 1fr;  
-grid-template-rows: 150px 100px 1fr 1fr 100px;
-  
-grid-template-areas:
-"he he he"
-"nv nv nv"
-"sb c1 c2"
-"sb c1 c2"
-"ft ft ft";
+    gap: 20px;
+    display: grid;
+    grid-template-columns: 20% 1fr 1fr;
+    grid-template-rows: 150px 100px 1fr 1fr 100px;
+    grid-template-areas:
+        "he he he"
+        "nv nv nv"
+        "sb c1 c2"
+        "sb c1 c2"
+        "ft ft ft";
+    min-height: 200vh;
     
- min-height: 200vh;
 }
-header, nav, .content1, .content2, main, footer {
+
+header, nav, .content1, .content2, main, footer, .middle, .megabild, .superbild {
     border-radius: 12px;
     padding: 20px;
-  }
+}
 header {
     display: flex;
+    flex-shrink: inherit;
     grid-area: he;
     background-color: #9FAED1;
     text-align: center;
@@ -31,14 +32,18 @@ header {
 
 nav {
     display: flex;
+    flex-direction: row;
+    gap: 50px;
+    padding-left: 50px;
+    padding-right: 50px;
+    flex-shrink: inherit;
     justify-content: space-between; 
     align-items: center;
     grid-area: nv;
     background-color: #808CA8;
     font-size: larger; 
     color: black;
-    padding-left: 100px;
-    padding-right: 100px;
+    
 }
 
 .content1 {
@@ -55,13 +60,7 @@ main {
     grid-area: sb;
     background-color: #616A80;
 }
-footer {
-    grid-area: ft;
-    background-color: #424857;
-    display: flex;
-    align-items: center;
-    gap: 10px; 
-}
+
 
 
 p {
@@ -101,8 +100,11 @@ a.active {
     ;
     min-height: 100vh;
     justify-content: center;
-    text-align: center;
+    text-align: center; 
     
+}
+a{
+    flex-shrink: initial;
 }
 .container {
     display: flex;
@@ -120,19 +122,26 @@ a.active {
 
 }
 .byx {
-
-  background-color:#424857 ;  
-  width: 270px;
-  margin: 10px;
-  border-radius: 15px;
-  justify-content: center;
+    background-color: #424857;
+    width: 270px;
+    margin: 10px;
+    border-radius: 15px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
 }
-.byx-imagine {
-height: 10px;
-margin-bottom: 15px;
-background-size: cover;
-border-radius: 15px 15px 0 0;
-justify-content: center;
+
+.byx img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover; 
+    border-radius: 10px;
+}
+
+
+.byx p {
+    padding-top: 15px;
 }
 .card a {
     background-color: black;
@@ -143,7 +152,9 @@ justify-content: center;
     margin: 20px 50px;
     justify-content: center;
 }
-.shurda{
+
+
+.halojsan{
     gap: 20px;  
     display: grid;
     grid-template-columns: 20% 1fr 20%;  
@@ -151,20 +162,13 @@ justify-content: center;
       
     grid-template-areas:
     "he he he"
-    "ne ne ne"
+    "nv nv nv"
     "me mi su"
     "me mi su"
     "me mi su"
     "ft ft ft";  
 }
-s{
-    grid-area: ne;
-    justify-content: center;
-    text-align: center;
-    border-radius: 12px;
-    padding: 20px;
 
-}
 header{
     grid-area: he;
     justify-content: center;
@@ -173,33 +177,89 @@ header{
     padding: 20px;
    
 }
-.big{
+footer{
     grid-area: ft;
     justify-content: left;
     text-align: center;
-    width: 1000px;
+    width: 96%;
+   background-color: #616A80;
+   align-items: center;
     
 }
 .middle {
-   
     grid-area: mi;
-    justify-content: center;
+    background-color: #9FAED1;
     text-align: center;
-    border-radius: 12px;
-    padding: 20px;
-  
 }
-.megabild{
+.megabild {
     grid-area: me;
-    justify-content: center;
-    text-align: center;
-    border-radius: 12px;
-    padding: 20px; 
+    background-color: #616A80;
+    display: flex;
+    flex-direction: column;
 }
-.superbild{
+
+.superbild {
     grid-area: su;
-    justify-content: center;
-    text-align: center;
-    border-radius: 12px;
-    padding: 20px;
+    background-color: #424857;
+    display: flex;
+    flex-direction: column;
+}
+.megabild, .superbild {
+    display: flex;
+    flex-direction: column;
+}
+
+
+.megabild img, .superbild img {
+    width: 100%;
+    height: 100%;
+    min-height: 450px; 
+    max-height: 600px; 
+    flex-grow: 1;
+    object-fit: cover; 
+    border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+    .bunda, .halojsan {
+        display: flex;
+        flex-direction: column;
+        min-height: auto;
+        gap: 15px;
+    }
+
+    .gyat {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+   
+    nav, footer {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding-left: 15px;
+        padding-right: 15px;
+        gap: 15px;
+    }
+
+
+    .content1 img, .content2 img, .megabild img, .superbild img {
+        width: 100%;
+        height: auto;
+        max-height: 350px;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+
+    .content2 {
+        justify-self: stretch;
+    }
+
+    .byx {
+        width: 90%;
+        max-width: 350px;
+    }
 }
